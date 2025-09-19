@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://i2184sb6an5g"]
+
+[ext_resource type="PackedScene" uid="uid://c4edp2fwf73s8" path="res://player.tscn" id="1_g1jqv"]
+[ext_resource type="PackedScene" uid="uid://b5w7p16b24evw" path="res://alien.tscn" id="2_v1q2w"]
+
+[node name="gameBoard" type="Node2D"]
+
+[node name="ScoreLabel" type="Label" parent="."]
+offset_left = 574.0
+offset_top = 4.0
+offset_right = 731.0
+offset_bottom = 65.0
+text = "Score: 0"
+
+[node name="player" parent="." instance=ExtResource("1_g1jqv")]
+position = Vector2(1050, 89)
+
+[node name="alien" parent="." instance=ExtResource("2_v1q2w")]
+position = Vector2(216, 145)
+
+[node name="alien2" parent="." instance=ExtResource("2_v1q2w")]
+position = Vector2(866, 468)
+
+[node name="alien3" parent="." instance=ExtResource("2_v1q2w")]
+position = Vector2(419, 436)
+
+[connection signal="alien_rescued" from="alien" to="." method="_on_alien_rescued"]
+[connection signal="alien_rescued" from="alien2" to="." method="_on_alien_rescued"]
+[connection signal="alien_rescued" from="alien3" to="." method="_on_alien_rescued"]

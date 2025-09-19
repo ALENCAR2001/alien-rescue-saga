@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://b5w7p16b24evw"]
+
+[ext_resource type="Script" path="res://alien.gd" id="1_i2a7w"]
+[ext_resource type="Texture2D" uid="uid://bvyyaf6fbl5e5" path="res://icon.svg" id="2_jqi2o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q0bds"]
+size = Vector2(128, 128)
+
+[node name="alien" type="Area2D"]
+script = ExtResource("1_i2a7w")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0.388235, 0.854902, 0.4, 1)
+texture = ExtResource("2_jqi2o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_q0bds")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
