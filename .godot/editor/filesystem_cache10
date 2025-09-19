@@ -1,0 +1,9 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1758241382
+alien.gd::GDScript::8985098396203868699::1758162873::0::1::::<>Area2D<><>0<>0<><>::
+alien.tscn::PackedScene::4539473447679190248::1758161561::0::1::::<><><>0<>0<><>::res://alien.gd<>uid://bvyyaf6fbl5e5::::res://icon.svg
+game_board.gd::GDScript::2502866363440522361::1758162803::0::1::::<>Node2D<><>0<>0<><>::
+game_board.tscn::PackedScene::618888072545174214::1758165978::0::1::::<><><>0<>0<><>::res://player.tscn<>res://alien.tscn
+icon.svg::CompressedTexture2D::1646812896505830082::1758156427::1758156453::1::::<><><>0<>0<>25d6b03f007b9cd39048bd3b9fe2824f<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+player.gd::GDScript::4213961750284058133::1758160823::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::6816785708654280901::1758160697::0::1::::<><><>0<>0<><>::res://player.gd<>uid://bvyyaf6fbl5e5::::res://icon.svg
